@@ -1,0 +1,9 @@
+{
+  "verbose": true,
+  "watch": [
+    "dist/server/**/*.mjs",
+    "server/**/*.ts"
+  ],
+  "ext": "ts,mjs",
+  "exec": "bun server/index.ts"
+}

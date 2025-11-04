@@ -1,0 +1,7 @@
+{
+  "verbose": false,
+  "watch": [
+    "client/**/*"
+  ],
+  "ext": "astro,ts,js,tsx,jsx,css,scss"
+}
